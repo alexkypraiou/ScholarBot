@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ScholarBot AI - Academic Tutor",
+  "description": "A high-end academic research assistant and live tutor that finds scholarly sources, generates visual explanations, and interacts in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
